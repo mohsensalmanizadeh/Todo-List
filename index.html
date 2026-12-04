@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="fa-IR" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <title>Todo-List</title>
+  </head>
+  <body>
+    <section class="todo__container">
+      <header class="todo__header">
+        <div>
+          <p class="todo__eyebrow">مدیریت برنامه</p>
+          <h1>فهرست کارها</h1>
+        </div>
+      </header>
+
+      <!--  ============ Section Add New Task ============  -->
+      <div class="todo__form--new">
+        <form action="#" class="form__new--task">
+          <input
+            type="text"
+            placeholder="اضافه کردن تسک جدید..."
+            autocomplete="off"
+            class="form__input"
+            id="add__input"
+          />
+
+          <button type="submit" class="btn__new--task">
+            <i class="fa-solid fa-paper-plane"></i>
+          </button>
+        </form>
+        <h2 class="error__message">فرم خالی است</h2>
+      </div>
+
+      <!--  ============ Section Edit Task ============  -->
+      <section class="todo__form--edit" id="form-wrapper">
+        <div class="todo__container--edit">
+          <h2 class="edit__text">اطلاعاتت را ویرایش کن</h2>
+          <form action="#" class="form__edit--task">
+            <input
+              type="text"
+              placeholder="اطلاعات جدید را وارد کن...."
+              autocomplete="off"
+              class="form__input"
+              id="edit__input"
+            />
+            <button type="submit" class="btn__edit--task">
+              <i class="fa-solid fa-paper-plane"></i>
+            </button>
+          </form>
+        </div>
+      </section>
+
+      <!--  =============== item's Todos ===============  -->
+      <ul class="todo__list"></ul>
+    </section>
+
+    <script src="main.js"></script>
+  </body>
+</html>
