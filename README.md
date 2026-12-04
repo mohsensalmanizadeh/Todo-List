@@ -24,7 +24,7 @@
 ۱. مخزن پروژه را دریافت کنید:
 
 ```bash
-git clone YOUR_REPOSITORY_URL
+git clone git@github.com:mohsensalmanizadeh/Todo-List.git
 ```
 
 ۲. وارد پوشه پروژه شوید.
